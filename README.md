@@ -47,23 +47,12 @@ Alternatively, install from a terminal, replacing the path with the actual locat
 
 ```bash
 # VS Code
-code --install-extension ./groq-inline-suggestions-1.9.2-win-x64.vsix
+code --install-extension ./groq-inline-suggestions-1.9.2.vsix
 
 # VSCodium
-codium --install-extension ./groq-inline-suggestions-1.9.2-win-x64.vsix
+codium --install-extension ./groq-inline-suggestions-1.9.2.vsix
 ```
 
-### Build a VSIX from source
-
-If the extension source files are available (including `package.json`, `extension.js`, `media/` and `bin/`), open a terminal in the source folder and run:
-
-```bash
-npm run package
-```
-
-This uses `npx` to run `@vscode/vsce` and creates a VSIX file in the current folder. A repository containing only the VSIX cannot be built from source. Install it using the steps above. Packaging requires Node.js, npm and network access to download the packaging tool.
-
-To try the source without packaging, open the source folder in VS Code or VSCodium and press **F5** to start an Extension Development Host. Run **Groq Inline: Set API Key** in the new window.
 
 ## Use
 
